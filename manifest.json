@@ -22,7 +22,7 @@
   },
   "oauth2": {
     "//comment":"please put in your client id down or contact me @ ramgopalpathumudi@gmail.com for Oauth2 client_id",
-    "client_id": "666862817244-09kur0emfv16sfrd1c2ficagael9g8kf.apps.googleusercontent.com", 
+    "client_id": "", 
     "scopes": [
       "https://mail.google.com/",
       "https://www.googleapis.com/auth/gmail.settings.basic",

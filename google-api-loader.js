@@ -13,7 +13,7 @@ window.addEventListener('load', function() {
         gapi.client.init({
             //Your client ID obtained from the Google Cloud Console
             //comment: please put in your client id down or contact me @ ramgopalpathumudi@gmail.com for Oauth2 client_id
-            clientId: '666862817244-7nemltq3lcduq3s36uo2qa7f6kr8ud86.apps.googleusercontent.com',
+            clientId: '',
             // The scopes required for accessing Gmail API
             scope: 'https://www.googleapis.com/auth/gmail.readonly',
             // Discovery document for the Gmail API
