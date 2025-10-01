@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "UnsubscribeR",
+  "icons": {
+    "500": "icon/logofinal.png"
+    
+  },
+  "version": "1.0",
+  "description": "Easily unsubscribe from promotional emails",
+  "permissions": ["activeTab", "identity", "storage"],
+  
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://www.googleapis.com/gmail/v1/*"
+  ],
+  
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "oauth2": {
+    "//comment":"please put in your client id down or contact me @ ramgopalpathumudi@gmail.com for Oauth2 client_id",
+    "client_id": "666862817244-09kur0emfv16sfrd1c2ficagael9g8kf.apps.googleusercontent.com", 
+    "scopes": [
+      "https://mail.google.com/",
+      "https://www.googleapis.com/auth/gmail.settings.basic",
+      "https://www.googleapis.com/auth/gmail.settings.sharing"
+
+    ]
+  }
+}

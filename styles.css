@@ -1,0 +1,93 @@
+body {
+  width: 720px;
+  height: 720px;
+  font-family: Arial, sans-serif;
+  background-color: #E3E7F1; 
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 650px;
+  margin: 20px auto;
+  background-color: #BDC6D9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+  
+}
+
+.logo {
+  position: absolute;
+  margin-top: 25px;
+  margin-right: 25px;
+  top: 10px;
+  right: 10px;
+  width: 100px; 
+  height: auto; 
+}
+
+
+
+.title {
+  margin-top: 10px; 
+
+  color: #333333; 
+}
+
+.btn {
+  
+  margin: 0 5px; 
+  background-color: #7391C8; 
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+  
+}
+
+.btn:hover {
+  background-color: #45a049; 
+}
+
+.email-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.email-item {
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #eff6f7; 
+  border-radius: 5px;
+}
+
+#move-to-trash-promotions,
+#move-to-trash-spam,
+#empty-trash,
+#untrash {
+  background-color: #7391C8;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#move-to-trash-promotions:hover,
+#move-to-trash-spam:hover,
+#empty-trash:hover,
+#untrash:hover {
+  background-color: #45a049;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnsubscribeR</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .container {
+      position: relative;
+    }
+
+    .btn {
+      margin: 5px;
+    }
+
+    @media screen and (max-width: 600px) {
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="icon/logofinal.png" alt="Extension Logo" class="logo">
+    
+    <button id="fetch-messages-btn" class="btn">Fetch Messages</button>
+    <button id="delete-selected-btn" class="btn" style="display: none;">Delete Selected</button>
+    <button id="unsubscribe-button" class="btn">Unsubscribe</button>
+    
+    <input type="checkbox" id="select-all-checkbox">
+    <label for="select-all-checkbox">Select All</label>
+    
+    <ul id="email-list" class="email-list"></ul>
+
+    <button id="move-to-trash-promotions" class="btn">Move Promotions to Trash</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

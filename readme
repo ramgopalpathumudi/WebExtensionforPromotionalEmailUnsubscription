@@ -1,0 +1,14 @@
+Change Client ID to your unique one in google-api-loader.js and manifest.json, that you can get from GCloud Console after OAuth 2.0 Verification 
+Load unpacked to extensions after turning developer mode on. 
+The app id should be given to the Gmail API dashboard at GCloud Console to start API connection.
+
+
+Contact Developer:
+
+ramgopalpathumudi@gmail.com
+webextensionmaker@gmail.com
+
+
+Developed in 2023-24.
+Team GB9 2020-24 CSE BATCH, SJEC (MANGALORE) 
+Prerana Bangera, Vinay R, Ramgopal Pathumudi & Rashmitha R
